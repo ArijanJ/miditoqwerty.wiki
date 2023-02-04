@@ -23,7 +23,7 @@
 
 ### There's too much delay!
 
-> This is not solvable problem, to bypass this you could listen to your piano and mute your PC sound.
+> This is not a solvable problem, to bypass this you could listen to your piano and mute your PC sound.
 
 ### My issue isn't on this list...
 
