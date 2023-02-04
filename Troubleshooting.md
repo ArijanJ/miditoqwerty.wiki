@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Startup issues:
 
 ### VCRUNTIMExxx.dll is missing!
