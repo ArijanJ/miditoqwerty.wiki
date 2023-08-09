@@ -1,5 +1,9 @@
 ## Startup issues:
 
+### The program crashes on startup without any output :(
+
+> You are likely missing updated graphics drivers, get the latest ones from your GPU manufacturer's website.
+
 ### VCRUNTIMExxx.dll is missing!
 
 > You need to install the MSVC runtime library, you can get it [here (x86)](https://aka.ms/vs/17/release/vc_redist.x86.exe) or [here (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe).
@@ -23,7 +27,7 @@
 
 ### There's too much delay!
 
-> This is not a solvable problem, to bypass this you could listen to your piano and mute your PC sound.
+> There's no solution to this problem, to bypass it you could listen to your piano and mute the sound from your computer.
 
 ### My issue isn't on this list...
 
